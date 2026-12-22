@@ -1,0 +1,10 @@
+# Input configuration
+move=w
+cast=c
+use=u
+items=i
+highlight=t
+save=s
+load=l
+help=?
+exit=q
